@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbershop - Параллакс сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Прелоадер -->
+    <div class="preloader">
+        <div class="preloader-text">HOHLOMA</div>
+    </div>
+    <!-- Заголовок -->
+    <header class="main-header">
+    <div class="container">
+        <div class="header-content">
+            <!-- Левая часть - адрес -->
+            <div class="header-left" data-animate="fade-right">
+                <div class="header-address">
+                    <span class="icon"></span>
+                    <span>Пенза, ул. Московская, 69</span>
+                </div>
+            </div>
+            
+            <!-- Центральная часть - часы работы -->
+            <div class="header-center" data-animate="fade-down">
+                <div class="working-hours">
+                    <span class="icon"></span>
+                    <span>Ежедневно с 10:00 до 20:00</span>
+                </div>
+            </div>
+            
+            <!-- Правая часть - телефон и кнопка -->
+            <div class="header-right" data-animate="fade-left">
+                <div class="header-phone">
+                    <span class="icon"></span>
+                    <a href="tel:+71234298298">+7 (123) 429-82-98</a>
+                </div>
+                <button class="header-btn">Записаться!</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!-- Основной контент -->
+    <main class="main-content">
+        <!-- Герой секция -->
+        <section class="hero-section">
+            <div class="parallax-bg" data-depth="0.1"></div>
+            <div class="hero-content">
+                <h1 class="hero-title" data-animate="fade-up">Hohloma</h1>
+                <p class="hero-subtitle" data-animate="fade-up" data-delay="0.2">Премиум барбершоп в самом сердце города</p>
+                <button class="cta-button" data-animate="fade-up" data-delay="0.4">Записаться</button>
+            </div>
+        </section>
+        <!-- О нас -->
+        <section class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text" data-animate="fade-right">
+                        <h2>О нашем барбершопе</h2>
+                        <p>Мы создаем не просто стрижки, а настоящие произведения искусства. Наши мастера с многолетним опытом помогут вам найти свой уникальный стиль.</p>
+                        <p>В нашем барбершопе царит атмосфера мужского клуба, где можно расслабиться, выпить качественный виски и получить безупречный сервис.</p>
+                    </div>
+                    <div class="about-image" data-animate="fade-left">
+                        <div class="parallax-image" data-depth="0.3"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Услуги -->
+        <section class="services-section">
+            <div class="parallax-bg" data-depth="0.2"></div>
+            <div class="container">
+                <h2 class="section-title" data-animate="fade-up">Наши услуги</h2>
+                <div class="services-grid">
+                    <div class="service-card" data-animate="fade-up" data-delay="0.1">
+                        <div class="service-icon">✂️</div>
+                        <h3>Мужская стрижка</h3>
+                        <p>Профессиональная стрижка с учетом особенностей вашего типа волос и формы лица</p>
+                    </div>
+                    <div class="service-card" data-animate="fade-up" data-delay="0.2">
+                        <div class="service-icon">🧔</div>
+                        <h3>Борода и усы</h3>
+                        <p>Стрижка, оформление и уход за бородой с использованием премиальных средств</p>
+                    </div>
+                    <div class="service-card" data-animate="fade-up" data-delay="0.3">
+                        <div class="service-icon">💈</div>
+                        <h3>Бритье опасной бритвой</h3>
+                        <p>Классическое бритье с распариванием и использованием натуральной косметики</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Наши мастера-->
+        <section class="masters-section">
+    <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Наши Мастера</h2>
+        <div class="masters-container">
+            <div class="masters-grid" data-animate="fade-up" data-delay="0.1">
+                <div class="masters-img">
+                    <img src="maksim-barber.jpg" alt="Максим">
+                </div>
+                <p class="masters-name">Максим</p>
+            </div>
+            
+            <div class="masters-grid" data-animate="fade-up" data-delay="0.2">
+                <div class="masters-img">
+                    <img src="kirill-barber.jpg" alt="Кирилл">
+                </div>
+                <p class="masters-name">Кирилл</p>
+            </div>
+            
+            <div class="masters-grid" data-animate="fade-up" data-delay="0.3">
+                <div class="masters-img">
+                    <img src="ariana-barber.jpg" alt="Ариана">
+                </div>
+                <p class="masters-name">Ариана</p>
+            </div>
+            
+            <div class="masters-grid" data-animate="fade-up" data-delay="0.4">
+                <div class="masters-img">
+                    <img src="vladimir-barber.jpg" alt="Владимир">
+                </div>
+                <p class="masters-name">Владимир</p>
+            </div>
+        </div>
+    </div>
+</section>
+        <!-- Варианты стрижек -->
+<section class="hairstyles-section">
+    <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Варианты стрижек</h2>
+        <div class="hairstyles-grid">
+            <!-- Мидпарт -->
+            <div class="hairstyle-card" data-animate="fade-up" data-delay="0.1">
+                <div class="hairstyle-image">
+                    <div class="parallax-image" data-depth="0.2" style="background-image: url('https://i.pinimg.com/originals/3c/b4/e3/3cb4e32c9abba151a5af71dbcfa4e8bb.jpg')"></div>
+                </div>
+                <div class="hairstyle-info">
+                    <h3 class="hairstyle-name">Мидпарт</h3>
+                    <p class="hairstyle-description">Современная стрижка с пробором по центру, создающая стильный и ухоженный образ</p>
+                    <div class="hairstyle-price">от 1500 ₽</div>
+                </div>
+            </div>
+
+            <!-- Топ кнот -->
+            <div class="hairstyle-card" data-animate="fade-up" data-delay="0.2">
+                <div class="hairstyle-image">
+                    <div class="parallax-image" data-depth="0.3" style="background-image: url('https://i.pinimg.com/originals/c8/b7/6c/c8b76cf62ad2c4a010d022a12c424ba1.jpg')"></div>
+                </div>
+                <div class="hairstyle-info">
+                    <h3 class="hairstyle-name">Топ кнот</h3>
+                    <p class="hairstyle-description">Модный пучок на макушке в сочетании с выбритыми висками</p>
+                    <div class="hairstyle-price">от 1800 ₽</div>
+                </div>
+            </div>
+
+            <!-- Баз кат -->
+            <div class="hairstyle-card" data-animate="fade-up" data-delay="0.3">
+                <div class="hairstyle-image">
+                    <div class="parallax-image" data-depth="0.4" style="background-image: url('https://i.pinimg.com/originals/ae/7e/fb/ae7efb535a59f12954fe64b2a7dd9210.jpg')"></div>
+                </div>
+                <div class="hairstyle-info">
+                    <h3 class="hairstyle-name">Баз кат</h3>
+                    <p class="hairstyle-description">Классическая короткая стрижка машинкой, подчеркивающая черты лица</p>
+                    <div class="hairstyle-price">от 1000 ₽</div>
+                </div>
+            </div>
+
+            <!-- Шторы -->
+            <div class="hairstyle-card" data-animate="fade-up" data-delay="0.4">
+                <div class="hairstyle-image">
+                    <div class="parallax-image" data-depth="0.5" style="background-image: url('https://i.pinimg.com/736x/65/b3/80/65b3809af5a8b65365302f876019ce38.jpg')"></div>
+                </div>
+                <div class="hairstyle-info">
+                    <h3 class="hairstyle-name">Шторы</h3>
+                    <p class="hairstyle-description">Стрижка с удлиненными прядями на лбу, создающая романтичный образ</p>
+                    <div class="hairstyle-price">от 1700 ₽</div>
+                </div>
+            </div>
+
+            <!-- Помпадур -->
+            <div class="hairstyle-card" data-animate="fade-up" data-delay="0.5">
+                <div class="hairstyle-image">
+                    <div class="parallax-image" data-depth="0.6" style="background-image: url('https://i.pinimg.com/736x/a8/46/a5/a846a504091dccf480cef97efe792a5f.jpg')"></div>
+                </div>
+                <div class="hairstyle-info">
+                    <h3 class="hairstyle-name">Помпадур</h3>
+                    <p class="hairstyle-description">Объемная укладка с зачесом волос назад и вверх, классика стиля</p>
+                    <div class="hairstyle-price">от 2000 ₽</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+        <!-- Галерея -->
+        <section class="gallery-section">
+            <div class="container">
+                <h2 class="section-title" data-animate="fade-up">Наши работы</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-animate="zoom-in" data-delay="0.1">
+                        <div class="parallax-image" data-depth="0.2"></div>
+                    </div>
+                    <div class="gallery-item" data-animate="zoom-in" data-delay="0.2">
+                        <div class="parallax-image" data-depth="0.3"></div>
+                    </div>
+                    <div class="gallery-item" data-animate="zoom-in" data-delay="0.3">
+                        <div class="parallax-image" data-depth="0.4"></div>
+                    </div>
+                    <div class="gallery-item" data-animate="zoom-in" data-delay="0.4">
+                        <div class="parallax-image" data-depth="0.5"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-content">
+    <div class="contact-info" data-animate="fade-right">
+        <h2>Контакты</h2>
+        <p><strong>Адрес:</strong> ул. Московская, 69</p>
+        <p><strong>Телефон:</strong> +7 (8412) 24-84-68</p>
+        <p><strong>Часы работы:</strong> Пн-Вс: 10:00 - 20:00</p>
+        <button class="cta-button">Записаться онлайн</button>
+    </div>
+    <div class="contact-map" data-animate="fade-left">
+        <div id="yandex-map">53.193798, 45.016814</div>
+    </div>
+</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Hohloma. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="registr.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
